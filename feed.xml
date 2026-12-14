@@ -92,7 +92,7 @@ Felipe M. Yonaha Mendes | CRECI-MS 15588-F]]></Description>
     </Listing>
     <Listing>
       <ListingID>UPPER-GRAND-PARK-APT-3Q</ListingID>
-      <Title><![CDATA[Apartamento 3 quartos com suíte, 70 m², Mata do Jacinto · R$ 3.500 com condomínio e IPTU]]></Title>
+      <Title><![CDATA[Apartamento 3 quartos com suíte, 70 m², Mata do Jacinto · R$ 3.250 com condomínio e IPTU]]></Title>
       <TransactionType>For Rent</TransactionType>
       <PublicationType>STANDARD</PublicationType>
       <DetailViewUrl>https://felipeyonaha12-bot.github.io/imoveis/upper-grand-park/</DetailViewUrl>
@@ -101,7 +101,7 @@ Felipe M. Yonaha Mendes | CRECI-MS 15588-F]]></Description>
         <PropertyType>Residential / Apartment</PropertyType>
         <Description><![CDATA[Apartamento de 70 m² com 3 quartos, sendo 1 suíte, no Residencial Upper Grand Park. Fica na Rua Afro Puga, 147, no Mata do Jacinto, em Campo Grande.
 
-O aluguel é de R$ 3.500 por mês, com condomínio e IPTU incluídos.
+O aluguel é de R$ 3.250 por mês, com condomínio e IPTU incluídos.
 
 A sala integra estar e jantar, tem sanca iluminada e ventilador de teto e se abre para a varanda, que já tem rede de proteção. A cozinha vem com armários em cima e embaixo, gaveteiros e bancada em pedra escura, e se liga à área de serviço, que tem janela própria.
 
@@ -120,7 +120,7 @@ Em resumo:
 Agende sua visita.
 
 HANNA Imóveis · CRECI-MS 15588-F]]></Description>
-        <RentalPrice currency="BRL" period="Monthly">3500</RentalPrice>
+        <RentalPrice currency="BRL" period="Monthly">3250</RentalPrice>
         <LivingArea unit="square metres">70</LivingArea>
         <Bedrooms>3</Bedrooms>
         <Bathrooms>2</Bathrooms>
