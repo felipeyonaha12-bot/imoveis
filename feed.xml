@@ -115,7 +115,7 @@ Em resumo:
 - Varanda com rede de proteção
 - Cozinha planejada e área de serviço com janela
 - Ar-condicionado em 2 quartos
-- Garantia: Fiador ou Seguro Fiança
+- Garantia: Seguro Fiança ou Caução
 
 Agende sua visita.
 
@@ -127,8 +127,8 @@ HANNA Imóveis · CRECI-MS 15588-F]]></Description>
         <Suites>1</Suites>
         <Garage type="Parking Space">1</Garage>
         <Warranties>
-          <Warranty>GUARANTOR</Warranty>
           <Warranty>INSURANCE_GUARANTEE</Warranty>
+          <Warranty>SECURITY_DEPOSIT</Warranty>
         </Warranties>
         <Features>
           <Feature>Balcony</Feature>
