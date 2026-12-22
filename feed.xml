@@ -202,7 +202,7 @@ HANNA Imóveis · CRECI-MS 15588-F]]></Description>
     </Listing>
     <Listing>
       <ListingID>INDAIA-MONTE-CASTELO-APT-3Q</ListingID>
-      <Title><![CDATA[Apto 3 quartos 75m² térreo, condomínio e IPTU inclusos - Indaiá]]></Title>
+      <Title><![CDATA[Apto 3 quartos 75m² térreo com vaga - Residencial Indaiá]]></Title>
       <TransactionType>For Rent</TransactionType>
       <PublicationType>STANDARD</PublicationType>
       <DetailViewUrl>https://felipeyonaha12-bot.github.io/imoveis/indaia/</DetailViewUrl>
@@ -237,7 +237,7 @@ HANNA Imóveis · CRECI-MS 15588-F]]></Description>
       <Details>
         <UsageType>Residential</UsageType>
         <PropertyType>Residential / Apartment</PropertyType>
-        <Description><![CDATA[Apartamento térreo de 3 quartos com 75 m² no Condomínio Residencial Indaiá, Monte Castelo, Campo Grande/MS. Pacote de R$ 1.500,00 com condomínio e IPTU inclusos. Recém-pintado.
+        <Description><![CDATA[Apartamento térreo de 3 quartos com 75 m² no Condomínio Residencial Indaiá, Monte Castelo, Campo Grande/MS. Aluguel de R$ 1.000,00, condomínio de R$ 410,00 e IPTU de R$ 136,00: total fixo de R$ 1.546,00 por mês. Recém-pintado.
 
 CARACTERÍSTICAS DO IMÓVEL:
 - Área útil de 75 m², unidade térrea
@@ -258,24 +258,28 @@ LOCALIZAÇÃO:
 - Fácil acesso à UCDB e ao Centro de Campo Grande
 
 VALORES E ENCARGOS:
-- Pacote mensal: R$ 1.500,00
-- Condomínio (R$ 410,00): incluso no pacote
-- IPTU (R$ 100,00/mês): incluso no pacote
-- Seguro incêndio: à parte, estimado em R$ 220,00
-- Água e gás: por consumo
+- Aluguel: R$ 1.000,00
+- Condomínio: R$ 410,00
+- IPTU: R$ 136,00
+- Total fixo mensal: R$ 1.546,00
+- Seguro incêndio: à parte, cerca de R$ 220,00 por ano
+- Água e gás: conforme consumo
 - Energia elétrica: individual, por consumo
 
 CONDIÇÕES:
-- Garantia locatícia: consultar
+- Garantia locatícia: seguro-fiança, fiador ou caução
 - Contrato de 30 meses
 - Sujeito a análise cadastral e comprovação de renda
 
 Felipe M. Yonaha Mendes | CRECI-MS 15588-F]]></Description>
-        <RentalPrice currency="BRL" period="Monthly">1500</RentalPrice>
+        <RentalPrice currency="BRL" period="Monthly">1000</RentalPrice>
         <LivingArea unit="square metres">75</LivingArea>
         <Bedrooms>3</Bedrooms>
         <Bathrooms>1</Bathrooms>
         <Garage type="Parking Space">1</Garage>
+        <PropertyAdministrationFee currency="BRL">410</PropertyAdministrationFee>
+        <YearlyTax currency="BRL">136</YearlyTax>
+        <Iptu currency="BRL" period="Monthly">136</Iptu>
       </Details>
       <Location displayAddress="All">
         <Country abbreviation="BR"><![CDATA[Brasil]]></Country>
